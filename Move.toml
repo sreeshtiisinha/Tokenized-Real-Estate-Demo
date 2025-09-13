@@ -1,0 +1,15 @@
+[package]
+name = "TokenizedREALEstateDemo"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xba62035e143f0dcd595ed9fff7ffed588f2ea89a239a6f6176659c608a01bbdc"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
